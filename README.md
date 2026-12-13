@@ -116,7 +116,6 @@ Percent of original price and number of entrants for each ticket for [Biopick202
 |PPBT   |    0.0831281|    1|
 |SNGX   |    0.0709877|    2|
 |XAIR   |    0.0607203|   18|
-|PCSA   |    0.0558069|    1|
 |AMPE   |    0.0412387|    2|
 |BNGO   |    0.0229167|    7|
 |CRIS   |    0.0102667|   11|
